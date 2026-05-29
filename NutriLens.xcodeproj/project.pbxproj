@@ -10,9 +10,22 @@
 		95C839312FC7428900C35017 /* NutriLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NutriLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		95C839A82FC782B500C35017 /* Exceptions for "NutriLens" folder in "NutriLens" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 95C839302FC7428900C35017 /* NutriLens */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		95C839332FC7428900C35017 /* NutriLens */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				95C839A82FC782B500C35017 /* Exceptions for "NutriLens" folder in "NutriLens" target */,
+			);
 			path = NutriLens;
 			sourceTree = "<group>";
 		};
@@ -253,6 +266,10 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NutriLens/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Yemek fotoğraflarını analiz etmek için kamera erişimi gerekiyor.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "HealthKit verilerini okumak";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "HealthKit verilerini yazmak";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +301,10 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NutriLens/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Yemek fotoğraflarını analiz etmek için kamera erişimi gerekiyor.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "HealthKit verilerini okumak";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "HealthKit verilerini yazmak";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
